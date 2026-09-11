@@ -122,3 +122,4 @@ Comprehensive Islamic lifestyle app built with Flutter and native Kotlin, coveri
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ao307&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
+
