@@ -1,137 +1,85 @@
-<h1 align="center">Hi, I'm Ali Ashraf 👋</h1>
+<div align="center">
 
-<h3 align="center">Mobile Software Engineer — 12+ apps live on the App Store and Google Play.</h3>
+# Ali Ashraf
 
-<p align="center">
-  <a href="https://ao307.vercel.app" target="_blank">Portfolio</a>
-  ·
-  <a href="https://linkedin.com/in/ao307" target="_blank">LinkedIn</a>
-  ·
-  <a href="mailto:aliashrafshahen@gmail.com">aliashrafshahen@gmail.com</a>
-</p>
+**Mobile Software Engineer** &nbsp;·&nbsp; Cairo, Egypt
 
----
+12+ apps live on the App Store and Google Play &nbsp;·&nbsp; 50+ projects delivered end to end
 
-### About Me
+<a href="https://ao307.vercel.app">Portfolio</a>
+&nbsp;·&nbsp;
+<a href="https://linkedin.com/in/ao307">LinkedIn</a>
+&nbsp;·&nbsp;
+<a href="https://mostaql.com/u/ao307">Mostaql</a>
+&nbsp;·&nbsp;
+<a href="mailto:aliashrafshahen@gmail.com">Email</a>
 
-Mobile software engineer with **4+ years** shipping production apps — 12+ live on the App Store and Google Play, and 50+ freelance projects delivered end to end.
+</div>
 
-Flutter and native Android are my depth: architecture, offline-first data, real-time features, payments and store releases. I work with AI models (Claude, GPT, Gemini) as part of the delivery cycle — spec-driven development, agentic coding and AI-assisted review — which is what lets me carry a product past the app itself, into the web and backend around it, without waiting on another team.
+<br>
 
-- 🔭 Currently working on production Flutter apps with clean, scalable architecture
-- 🧩 Multi-app systems, real-time features, maps, subscriptions, payments and push notifications
-- 🚀 Published and maintained on both **App Store** and **Google Play**
-- 🤖 AI in the delivery loop — spec-driven development, agentic coding, AI-assisted review
-- 💬 Comfortable owning a project alone, and equally comfortable inside a cross-functional team
-- 📫 Reach me at **aliashrafshahen@gmail.com**
+Flutter and native Android are my depth — architecture, offline-first data, real-time features, payments and store releases.
 
----
+I work with AI models as part of the delivery cycle: spec-driven development, agentic coding, AI-assisted review. That is what lets me carry a product past the app itself, into the web and backend around it, without waiting on another team. Comfortable owning a project alone, and equally comfortable inside a cross-functional team.
 
-### Tech Stack
+<br>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,kotlin,androidstudio,figma,git,github" alt="Tech stack" />
-</p>
+## Shipped
 
-### Mobile Development
+| | | |
+| :-- | :-- | :-- |
+| **Ajirly** | Property rental and reservations — separate apps for owners and renters, with listings, availability calendars, bookings and in-app messaging. | [iOS](https://apps.apple.com/us/app/id6499079101) · [Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.user.iq) <br> [Provider iOS](https://apps.apple.com/us/app/id6499032520) · [Provider Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.provider) |
+| **Jayek** | On-demand barber platform — real-time booking and chat over WebSockets, live tracking on Maps, in-app payments. | [iOS](https://apps.apple.com/us/app/id6751446398) · [Android](https://play.google.com/store/apps/details?id=com.client.jayek) <br> [Barber iOS](https://apps.apple.com/us/app/id6751446201) · [Barber Android](https://play.google.com/store/apps/details?id=com.ao307.provider.jayek) |
+| **Driving Education** | Driving school for women — lesson booking with certified instructors, interactive theory tests, progress tracking. | [iOS](https://apps.apple.com/us/app/id6744862262) · [Android](https://play.google.com/store/apps/details?id=com.ao307.drivingeducation) |
+| **Tamen Qalbak** | Islamic lifestyle app — prayer times, audio Quran, Azkar, Qibla compass. Offline-first on SQLite, native Kotlin modules, in-app subscriptions. | [Android](https://play.google.com/store/apps/details?id=com.ao307.qalbk.tamn) |
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![BLoC](https://img.shields.io/badge/BLoC-1E88E5?style=flat-square)
-![Cubit](https://img.shields.io/badge/Cubit-1565C0?style=flat-square)
-![Provider](https://img.shields.io/badge/Provider-5C6BC0?style=flat-square)
-![GetX](https://img.shields.io/badge/GetX-7B1FA2?style=flat-square)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-2E7D32?style=flat-square)
-![SOLID](https://img.shields.io/badge/SOLID-455A64?style=flat-square)
+<details>
+<summary><b>What I built in each</b></summary>
 
-### AI-Assisted Engineering
+<br>
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![GPT](https://img.shields.io/badge/GPT-412991?style=flat-square&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Agentic Coding](https://img.shields.io/badge/Agentic_Coding-6E56CF?style=flat-square)
-![Spec-Driven Development](https://img.shields.io/badge/Spec--Driven_Development-0B7285?style=flat-square)
-![AI-Assisted Code Review](https://img.shields.io/badge/AI--Assisted_Code_Review-2F9E44?style=flat-square)
+**Ajirly** — Built and maintained the Flutter apps for both the owner and the renter side over a shared core. Reservation flows, property management, ratings, media handling and API integration. Supported production releases on both stores for a multi-app marketplace.
 
-### Integrations & Tooling
+**Jayek** — Built the customer and barber apps. Integrated real-time chat, live maps with background location, Firebase notifications and secure local storage. Implemented booking, service management, navigation and the provider's earnings workflow.
 
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
-![Dio](https://img.shields.io/badge/Dio-1976D2?style=flat-square)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![Pusher](https://img.shields.io/badge/Pusher-300D4F?style=flat-square&logo=pusher&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-263238?style=flat-square)
+**Driving Education** — Developed the booking, learning, testing and progress-tracking flows. Built accessible UI for beginner learners and instructor-driven learning paths. Published and maintained production builds on Android and iOS.
 
----
+**Tamen Qalbak** — Clean Architecture with BLoC. SQLite for offline access, native Kotlin modules for FCM and Android system-level operations, plus localization, in-app subscriptions, AdMob and push notifications.
 
-### Featured Apps
+</details>
 
-### [Ajirly](https://play.google.com/store/apps/details?id=com.ao307.ajirly.user.iq)
+> The full catalogue, with every store link, is at **[ao307.vercel.app](https://ao307.vercel.app)**
 
-Property rental and reservation platform with separate apps for users and providers. Owners can list properties, manage prices and availability, upload images, and handle reservations, while users can book, track reservations, rate properties, and communicate with owners.
+<br>
 
-#### Contributions
+## Toolkit
 
-- Built and maintained Flutter apps for both user and provider experiences.
-- Implemented reservation flows, property management, ratings, media handling, and API integrations.
-- Supported production releases across Android and iOS for a multi-app marketplace system.
+| | |
+| :-- | :-- |
+| **Mobile** | Flutter · Dart · Kotlin · BLoC & Cubit · Provider · GetX · Clean Architecture · SOLID |
+| **Real-time & data** | Firebase · Socket.IO · Pusher · Dio & HTTP · RESTful APIs · SQLite · Offline-first · Maps |
+| **AI in the delivery loop** | Claude · GPT · Gemini · Agentic coding · Spec-driven development · AI-assisted code review |
+| **Delivery** | Git · CI/CD · App Store & Play Console releases · Arabic / English localization · Unit testing |
 
-**Downloads:** User app ([Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.user.iq) | [iOS](https://apps.apple.com/us/app/id6499079101)) - Provider app ([Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.provider) | [iOS](https://apps.apple.com/us/app/id6499032520))
+<br>
 
-### [Jayek](https://play.google.com/store/apps/details?id=com.client.jayek)
+## Experience
 
-Two-sided on-demand barber platform with dedicated apps for customers and barbers. Customers can book barbers to their location, track live movement on maps, chat in real time, manage bookings, and pay securely, while barbers can receive requests, navigate to clients, manage services, and track earnings.
+| | | |
+| :-- | :-- | :-- |
+| **Const-Tech** | Software Engineer · Mobile | Nov 2022 — present |
+| **Mostaql** | Senior Software Engineer · Mobile — 50+ freelance projects | Nov 2023 — present |
+| **Webtek Digital** | Software Engineer · Mobile | Sep 2022 — Nov 2024 |
+| **Orange Digital Center** | Flutter Developer, trainee — hackathon 1st place | Jun 2022 — Sep 2022 |
 
-#### Contributions
+<br>
 
-- Built customer and barber Flutter apps with clean, scalable architecture.
-- Integrated real-time chat, live maps, background location, Firebase notifications, and secure local storage.
-- Implemented booking, service management, navigation, and provider workflow features.
+<div align="center">
 
-**Downloads:** User app ([Android](https://play.google.com/store/apps/details?id=com.client.jayek) | [iOS](https://apps.apple.com/us/app/id6751446398)) - Provider app ([Android](https://play.google.com/store/apps/details?id=com.ao307.provider.jayek) | [iOS](https://apps.apple.com/us/app/id6751446201))
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ao307&hide_border=true&background=00000000&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ao307&hide_border=true&background=00000000&stroke=D0D7DE&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=656D76&sideLabels=656D76&dates=8C959F" />
+  <img src="https://streak-stats.demolab.com?user=ao307&hide_border=true" alt="GitHub contribution streak" />
+</picture>
 
-### [Driving Education](https://play.google.com/store/apps/details?id=com.ao307.drivingeducation)
-
-Women-focused driving education app that helps learners book practical driving lessons, take interactive theoretical tests, track personal progress, and follow learning plans based on their schedule and skill level.
-
-#### Contributions
-
-- Developed booking, learning, testing, and progress-tracking flows in Flutter.
-- Built polished, accessible UI flows for beginner learners and instructor-driven learning paths.
-- Published and maintained production builds for Android and iOS.
-
-**Downloads:** [Android](https://play.google.com/store/apps/details?id=com.ao307.drivingeducation) | [iOS](https://apps.apple.com/us/app/id6744862262)
-
-### [Tamen Qalbak](https://play.google.com/store/apps/details?id=com.ao307.qalbk.tamn)
-
-Comprehensive Islamic lifestyle app built with Flutter and native Kotlin, covering prayer times, Quran, Azkar, Doas, digital rosary, Qibla compass, subscriptions, ads, and offline-first local storage.
-
-#### Contributions
-
-- Built a clean, scalable Flutter architecture using BLoC.
-- Integrated SQLite for offline access and native Kotlin modules for Android system-level features.
-- Implemented localization, monetization, push notifications, and responsive UI flows.
-
-**Downloads:** [Android](https://play.google.com/store/apps/details?id=com.ao307.qalbk.tamn)
-
-> More apps, with the full list and store links: **[ao307.vercel.app](https://ao307.vercel.app)**
-
----
-
-### Experience Snapshot
-
-- **Const-Tech** - Software Engineer · Mobile *(Nov 2022 – present)*
-- **Webtek Digital** - Software Engineer · Mobile *(Sep 2022 – Nov 2024)*
-- **Mostaql — Freelance** - Senior Software Engineer · Mobile *(Nov 2023 – present)* — 50+ projects delivered end to end
-- **Orange Digital Center** - Flutter Developer Trainee *(Jun 2022 – Sep 2022)* — hackathon 1st place
-
----
-
-### GitHub Streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ao307&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+</div>
