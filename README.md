@@ -6,8 +6,6 @@
 
 12+ apps live on the App Store and Google Play &nbsp;·&nbsp; 50+ projects delivered end to end
 
-<a href="https://ao307.vercel.app">Portfolio</a>
-&nbsp;·&nbsp;
 <a href="https://linkedin.com/in/ao307">LinkedIn</a>
 &nbsp;·&nbsp;
 <a href="https://mostaql.com/u/ao307">Mostaql</a>
@@ -47,10 +45,6 @@ I work with AI models as part of the delivery cycle: spec-driven development, ag
 **Tamen Qalbak** — Clean Architecture with BLoC. SQLite for offline access, native Kotlin modules for FCM and Android system-level operations, plus localization, in-app subscriptions, AdMob and push notifications.
 
 </details>
-
-> The full catalogue, with every store link, is at **[ao307.vercel.app](https://ao307.vercel.app)**
-
-<br>
 
 ## Toolkit
 
