@@ -20,7 +20,7 @@ Cairo, Egypt &nbsp;·&nbsp; 50+ projects delivered end to end
 
 <br>
 
-Flutter and native Android are my depth — architecture, offline-first data, real-time features, payments and store releases.
+Flutter is my depth — architecture, offline-first data, real-time features, payments and store releases. I drop to native when the platform demands it — Kotlin on Android, Swift on iOS — for background services, platform channels, anything the framework cannot reach on its own.
 
 I work with AI models as part of the delivery cycle: spec-driven development, agentic coding, AI-assisted review. That is what lets me carry a product past the app itself, into the web and backend around it, without waiting on another team. Comfortable owning a project alone, and equally comfortable inside a cross-functional team.
 
@@ -85,6 +85,7 @@ flowchart LR
   <img src="https://cdn.simpleicons.org/flutter/02569B" height="30" alt="Flutter" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/dart/0175C2" height="30" alt="Dart" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/kotlin/7F52FF" height="30" alt="Kotlin" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/swift/F05138" height="30" alt="Swift" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/androidstudio/3DDC84" height="30" alt="Android Studio" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/firebase/FFCA28" height="30" alt="Firebase" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/socketdotio/25C2A0" height="30" alt="Socket.IO" />&nbsp;&nbsp;
