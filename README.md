@@ -35,27 +35,17 @@ on working with the phone in flight mode.
 
 ```mermaid
 flowchart LR
-    UI["<b>UI</b><br/>widgets · slivers · RTL"]
-    BLOC["<b>BLoC / Cubit</b><br/>one state per screen"]
-    UC["<b>Use cases</b><br/>pure Dart, no Flutter"]
-    REPO["<b>Repository</b><br/>an interface per feature"]
-    API["<b>REST · Sockets</b><br/>Dio · Socket.IO · Pusher"]
-    DB["<b>SQLite</b><br/>offline-first cache"]
-    FCM["<b>Firebase</b><br/>FCM · analytics"]
+    UI["UI<br/>slivers · RTL"] --> BLOC["BLoC<br/>one state per screen"]
+    BLOC --> UC["Use case<br/>pure Dart"]
+    UC --> REPO["Repository<br/>an interface"]
+    REPO --> SRC["REST · Sockets<br/>SQLite · Firebase"]
 
-    UI <--> BLOC
-    BLOC --> UC
-    UC --> REPO
-    REPO --> API
-    REPO --> DB
-    REPO --> FCM
-
-    classDef presentation fill:#0969DA22,stroke:#0969DA,stroke-width:2px
-    classDef domain fill:#8250DF22,stroke:#8250DF,stroke-width:2px
-    classDef data fill:#1A7F3722,stroke:#1A7F37,stroke-width:2px
-    class UI,BLOC presentation
-    class UC,REPO domain
-    class API,DB,FCM data
+    classDef p fill:#0969DA22,stroke:#0969DA,stroke-width:2px
+    classDef d fill:#8250DF22,stroke:#8250DF,stroke-width:2px
+    classDef s fill:#1A7F3722,stroke:#1A7F37,stroke-width:2px
+    class UI,BLOC p
+    class UC,REPO d
+    class SRC s
 ```
 
 <br>
