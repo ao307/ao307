@@ -2,9 +2,13 @@
 
 # Ali Ashraf
 
-**Mobile Software Engineer** &nbsp;·&nbsp; Cairo, Egypt
+<a href="https://github.com/ao307">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=620&height=42&lines=Mobile+Software+Engineer;12%2B+apps+live+on+the+App+Store+%26+Google+Play;Flutter+%C2%B7+Native+Android+%C2%B7+AI+in+the+delivery+loop" alt="Mobile Software Engineer" />
+</a>
 
-12+ apps live on the App Store and Google Play &nbsp;·&nbsp; 50+ projects delivered end to end
+<br>
+
+Cairo, Egypt &nbsp;·&nbsp; 50+ projects delivered end to end
 
 <a href="https://linkedin.com/in/ao307">LinkedIn</a>
 &nbsp;·&nbsp;
@@ -24,12 +28,12 @@ I work with AI models as part of the delivery cycle: spec-driven development, ag
 
 ## Shipped
 
-| | | |
-| :-- | :-- | :-- |
-| **Ajirly** | Property rental and reservations — separate apps for owners and renters, with listings, availability calendars, bookings and in-app messaging. | [iOS](https://apps.apple.com/us/app/id6499079101) · [Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.user.iq) <br> [Provider iOS](https://apps.apple.com/us/app/id6499032520) · [Provider Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.provider) |
-| **Jayek** | On-demand barber platform — real-time booking and chat over WebSockets, live tracking on Maps, in-app payments. | [iOS](https://apps.apple.com/us/app/id6751446398) · [Android](https://play.google.com/store/apps/details?id=com.client.jayek) <br> [Barber iOS](https://apps.apple.com/us/app/id6751446201) · [Barber Android](https://play.google.com/store/apps/details?id=com.ao307.provider.jayek) |
-| **Driving Education** | Driving school for women — lesson booking with certified instructors, interactive theory tests, progress tracking. | [iOS](https://apps.apple.com/us/app/id6744862262) · [Android](https://play.google.com/store/apps/details?id=com.ao307.drivingeducation) |
-| **Tamen Qalbak** | Islamic lifestyle app — prayer times, audio Quran, Azkar, Qibla compass. Offline-first on SQLite, native Kotlin modules, in-app subscriptions. | [Android](https://play.google.com/store/apps/details?id=com.ao307.qalbk.tamn) |
+| | App | What it is | Get it |
+| :-: | :-- | :-- | :-- |
+| <img src="https://play-lh.googleusercontent.com/xxHODDZEN1qLqywA4XXjnbKpzaoLKT7WEVpSEEqzwXH-SZeiSy4_f5sLjATCFhRGJjdOGhfQhx1id9xeHE1HoY8=w240-h480" width="46" alt="" /> | **Ajirly** | Property rental and reservations — separate apps for owners and renters, with listings, availability calendars, bookings and in-app messaging. | [iOS](https://apps.apple.com/us/app/id6499079101) · [Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.user.iq) <br> [Provider iOS](https://apps.apple.com/us/app/id6499032520) · [Provider Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.provider) |
+| <img src="https://play-lh.googleusercontent.com/F0LAGZkEUPNo7zUCZntUs1nfmVnjgUAbPrStXbUjarl2py66PgaWXGRVbup8Ei1h75iomqofwq4E255YDolr=w240-h480" width="46" alt="" /> | **Jayek** | On-demand barber platform — real-time booking and chat over WebSockets, live tracking on Maps, secure in-app payments. | [iOS](https://apps.apple.com/us/app/id6751446398) · [Android](https://play.google.com/store/apps/details?id=com.client.jayek) <br> [Barber iOS](https://apps.apple.com/us/app/id6751446201) · [Barber Android](https://play.google.com/store/apps/details?id=com.ao307.provider.jayek) |
+| <img src="https://play-lh.googleusercontent.com/DcAjVug0n9PhquAc391YSYujwAk1dga4MCmrkXMbGMoy86ZliSvR0qe5pU8Cnrc212Oax9PklWan9B3aQNfT=w240-h480" width="46" alt="" /> | **Driving Education** | Driving school for women — lesson booking with certified instructors, interactive theory tests, progress tracking. | [iOS](https://apps.apple.com/us/app/id6744862262) · [Android](https://play.google.com/store/apps/details?id=com.ao307.drivingeducation) |
+| <img src="https://play-lh.googleusercontent.com/sRc3iPuMCzAZnv2pZ_Ylj4h7VmD3lM4zx1JstFD5lX8PtWXj0JriGEFuK_dsoutlfqHQp2hEXmr0_Fuu-G2xl9w=w240-h480" width="46" alt="" /> | **Tamen Qalbak** | Islamic lifestyle app — prayer times, audio Quran, Azkar, Qibla compass. Offline-first on SQLite, native Kotlin modules, in-app subscriptions. | [Android](https://play.google.com/store/apps/details?id=com.ao307.qalbk.tamn) |
 
 <details>
 <summary><b>What I built in each</b></summary>
@@ -46,9 +50,26 @@ I work with AI models as part of the delivery cycle: spec-driven development, ag
 
 </details>
 
+<br>
+
 ## Toolkit
 
-| | |
+<p>
+  <img src="https://cdn.simpleicons.org/flutter/02569B" height="30" alt="Flutter" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/dart/0175C2" height="30" alt="Dart" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/kotlin/7F52FF" height="30" alt="Kotlin" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/androidstudio/3DDC84" height="30" alt="Android Studio" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/firebase/FFCA28" height="30" alt="Firebase" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/socketdotio/25C2A0" height="30" alt="Socket.IO" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/sqlite/003B57" height="30" alt="SQLite" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/anthropic/D97757" height="30" alt="Claude" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="30" alt="Gemini" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/F05032" height="30" alt="Git" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/githubactions/2088FF" height="30" alt="GitHub Actions" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/figma/F24E1E" height="30" alt="Figma" />
+</p>
+
+| Area | What I use |
 | :-- | :-- |
 | **Mobile** | Flutter · Dart · Kotlin · BLoC & Cubit · Provider · GetX · Clean Architecture · SOLID |
 | **Real-time & data** | Firebase · Socket.IO · Pusher · Dio & HTTP · RESTful APIs · SQLite · Offline-first · Maps |
@@ -59,7 +80,7 @@ I work with AI models as part of the delivery cycle: spec-driven development, ag
 
 ## Experience
 
-| | | |
+| Company | Role | When |
 | :-- | :-- | :-- |
 | **Const-Tech** | Software Engineer · Mobile | Nov 2022 — present |
 | **Mostaql** | Senior Software Engineer · Mobile — 50+ freelance projects | Nov 2023 — present |
