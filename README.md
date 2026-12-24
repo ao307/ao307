@@ -3,7 +3,7 @@
 # Ali Ashraf
 
 <a href="https://github.com/ao307">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=620&height=42&lines=Mobile+Software+Engineer;12%2B+apps+live+on+the+App+Store+%26+Google+Play;Flutter+%C2%B7+Native+Android+%C2%B7+AI+in+the+delivery+loop" alt="Mobile Software Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=800&height=46&lines=Mobile+Software+Engineer;12%2B+apps+live+on+the+App+Store+%26+Google+Play;Flutter+%C2%B7+Native+Android+%C2%B7+AI+in+the+loop" alt="Mobile Software Engineer" />
 </a>
 
 <br>
