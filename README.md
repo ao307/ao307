@@ -18,7 +18,7 @@ Mobile software engineer with **4+ years** shipping production apps — 12+ live
 
 Flutter and native Android are my depth: architecture, offline-first data, real-time features, payments and store releases. I work with AI models (Claude, GPT, Gemini) as part of the delivery cycle — spec-driven development, agentic coding and AI-assisted review — which is what lets me carry a product past the app itself, into the web and backend around it, without waiting on another team.
 
-- 🔭 Currently on **Host**, a licensed Saudi tourism platform, part-time with Ruwad Almaqayees
+- 🔭 Currently working on production Flutter apps with clean, scalable architecture
 - 🧩 Multi-app systems, real-time features, maps, subscriptions, payments and push notifications
 - 🚀 Published and maintained on both **App Store** and **Google Play**
 - 🤖 AI in the delivery loop — spec-driven development, agentic coding, AI-assisted review
@@ -81,18 +81,6 @@ Property rental and reservation platform with separate apps for users and provid
 
 **Downloads:** User app ([Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.user.iq) | [iOS](https://apps.apple.com/us/app/id6499079101)) - Provider app ([Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.provider) | [iOS](https://apps.apple.com/us/app/id6499032520))
 
-### [Host](https://play.google.com/store/apps/details?id=com.application.host)
-
-Licensed Saudi tourism platform for daily booking of hospitality units — resorts, chalets, rest houses, camps and serviced apartments — plus leisure activities. Listings are shown city by city with photos, specifications, location, pricing, payment methods and booking terms, serving both the host and the guest.
-
-#### Contributions
-
-- Redesigned the app end to end, then continued on feature work.
-- Built listing flows with media, pricing and availability, plus booking and payment flows.
-- Performance work and production releases to both stores.
-
-**Downloads:** [Android](https://play.google.com/store/apps/details?id=com.application.host) | [iOS](https://apps.apple.com/us/app/id6477374567)
-
 ### [Jayek](https://play.google.com/store/apps/details?id=com.client.jayek)
 
 Two-sided on-demand barber platform with dedicated apps for customers and barbers. Customers can book barbers to their location, track live movement on maps, chat in real time, manage bookings, and pay securely, while barbers can receive requests, navigate to clients, manage services, and track earnings.
@@ -136,7 +124,6 @@ Comprehensive Islamic lifestyle app built with Flutter and native Kotlin, coveri
 ### Experience Snapshot
 
 - **Const-Tech** - Software Engineer · Mobile *(Nov 2022 – present)*
-- **Ruwad Almaqayees** - Flutter Developer, part-time *(Jul 2026 – present)* — the Host platform
 - **Webtek Digital** - Software Engineer · Mobile *(Sep 2022 – Nov 2024)*
 - **Mostaql — Freelance** - Senior Software Engineer · Mobile *(Nov 2023 – present)* — 50+ projects delivered end to end
 - **Orange Digital Center** - Flutter Developer Trainee *(Jun 2022 – Sep 2022)* — hackathon 1st place
