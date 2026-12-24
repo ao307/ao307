@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Ali Ashraf 👋</h1>
 
-<h3 align="center">Flutter Developer building scalable, polished mobile apps for iOS and Android.</h3>
+<h3 align="center">Mobile Software Engineer — 12+ apps live on the App Store and Google Play.</h3>
 
 <p align="center">
-  <a href="mailto:aliashrafshahen@gmail.com">Email</a>
+  <a href="https://ao307.vercel.app" target="_blank">Portfolio</a>
   ·
   <a href="https://linkedin.com/in/ao307" target="_blank">LinkedIn</a>
   ·
@@ -14,14 +14,15 @@
 
 ### About Me
 
-I'm a Flutter Developer with **4+ years of experience** building, scaling, and publishing production-ready mobile applications for iOS and Android.
+Mobile software engineer with **4+ years** shipping production apps — 12+ live on the App Store and Google Play, and 50+ freelance projects delivered end to end.
 
-I focus on turning product ideas into stable mobile experiences with clean architecture, reliable state management, smooth UI/UX, API integrations, Firebase services, offline-first features, app performance, and release-ready delivery.
+Flutter and native Android are my depth: architecture, offline-first data, real-time features, payments and store releases. I work with AI models (Claude, GPT, Gemini) as part of the delivery cycle — spec-driven development, agentic coding and AI-assisted review — which is what lets me carry a product past the app itself, into the web and backend around it, without waiting on another team.
 
-- 🔭 Currently working on production Flutter apps with clean, scalable architecture
-- 🧩 Experienced in multi-app systems, real-time features, maps, subscriptions, payments, and push notifications
-- 🚀 Published and maintained apps on both **App Store** and **Google Play**
-- 💬 Comfortable leading full mobile projects end-to-end, including task planning, team coordination, backend follow-up, Flutter development, release, and post-launch improvements
+- 🔭 Currently on **Host**, a licensed Saudi tourism platform, part-time with Ruwad Almaqayees
+- 🧩 Multi-app systems, real-time features, maps, subscriptions, payments and push notifications
+- 🚀 Published and maintained on both **App Store** and **Google Play**
+- 🤖 AI in the delivery loop — spec-driven development, agentic coding, AI-assisted review
+- 💬 Comfortable owning a project alone, and equally comfortable inside a cross-functional team
 - 📫 Reach me at **aliashrafshahen@gmail.com**
 
 ---
@@ -29,7 +30,7 @@ I focus on turning product ideas into stable mobile experiences with clean archi
 ### Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,kotlin,swift,androidstudio,figma,git,github" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,kotlin,androidstudio,figma,git,github" alt="Tech stack" />
 </p>
 
 ### Mobile Development
@@ -40,10 +41,20 @@ I focus on turning product ideas into stable mobile experiences with clean archi
 ![Cubit](https://img.shields.io/badge/Cubit-1565C0?style=flat-square)
 ![Provider](https://img.shields.io/badge/Provider-5C6BC0?style=flat-square)
 ![GetX](https://img.shields.io/badge/GetX-7B1FA2?style=flat-square)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-2E7D32?style=flat-square)
 ![SOLID](https://img.shields.io/badge/SOLID-455A64?style=flat-square)
 
-### Backend, Integrations & Tooling
+### AI-Assisted Engineering
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![GPT](https://img.shields.io/badge/GPT-412991?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Agentic Coding](https://img.shields.io/badge/Agentic_Coding-6E56CF?style=flat-square)
+![Spec-Driven Development](https://img.shields.io/badge/Spec--Driven_Development-0B7285?style=flat-square)
+![AI-Assisted Code Review](https://img.shields.io/badge/AI--Assisted_Code_Review-2F9E44?style=flat-square)
+
+### Integrations & Tooling
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
@@ -69,6 +80,18 @@ Property rental and reservation platform with separate apps for users and provid
 - Supported production releases across Android and iOS for a multi-app marketplace system.
 
 **Downloads:** User app ([Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.user.iq) | [iOS](https://apps.apple.com/us/app/id6499079101)) - Provider app ([Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.provider) | [iOS](https://apps.apple.com/us/app/id6499032520))
+
+### [Host](https://play.google.com/store/apps/details?id=com.application.host)
+
+Licensed Saudi tourism platform for daily booking of hospitality units — resorts, chalets, rest houses, camps and serviced apartments — plus leisure activities. Listings are shown city by city with photos, specifications, location, pricing, payment methods and booking terms, serving both the host and the guest.
+
+#### Contributions
+
+- Redesigned the app end to end, then continued on feature work.
+- Built listing flows with media, pricing and availability, plus booking and payment flows.
+- Performance work and production releases to both stores.
+
+**Downloads:** [Android](https://play.google.com/store/apps/details?id=com.application.host) | [iOS](https://apps.apple.com/us/app/id6477374567)
 
 ### [Jayek](https://play.google.com/store/apps/details?id=com.client.jayek)
 
@@ -106,14 +129,17 @@ Comprehensive Islamic lifestyle app built with Flutter and native Kotlin, coveri
 
 **Downloads:** [Android](https://play.google.com/store/apps/details?id=com.ao307.qalbk.tamn)
 
+> More apps, with the full list and store links: **[ao307.vercel.app](https://ao307.vercel.app)**
+
 ---
 
 ### Experience Snapshot
 
-- **Const-Tech** - Flutter Developer
-- **Webtek Digital** - Flutter Developer
-- **Orange Digital Center** - Flutter Developer Trainee
-- **Freelance Projects** - Full project leadership, including requirements analysis, task distribution, backend coordination, Flutter development, client communication, release, and post-launch support
+- **Const-Tech** - Software Engineer · Mobile *(Nov 2022 – present)*
+- **Ruwad Almaqayees** - Flutter Developer, part-time *(Jul 2026 – present)* — the Host platform
+- **Webtek Digital** - Software Engineer · Mobile *(Sep 2022 – Nov 2024)*
+- **Mostaql — Freelance** - Senior Software Engineer · Mobile *(Nov 2023 – present)* — 50+ projects delivered end to end
+- **Orange Digital Center** - Flutter Developer Trainee *(Jun 2022 – Sep 2022)* — hackathon 1st place
 
 ---
 
@@ -122,4 +148,3 @@ Comprehensive Islamic lifestyle app built with Flutter and native Kotlin, coveri
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ao307&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
-
