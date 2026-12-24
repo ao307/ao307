@@ -26,6 +26,40 @@ I work with AI models as part of the delivery cycle: spec-driven development, ag
 
 <br>
 
+## How I build
+
+Every app above is the same shape underneath. The UI never reaches a network
+or a database directly — it asks a use case, and the use case asks an
+interface. That is what keeps a feature testable, and what lets a screen go
+on working with the phone in flight mode.
+
+```mermaid
+flowchart LR
+    UI["<b>UI</b><br/>widgets · slivers · RTL"]
+    BLOC["<b>BLoC / Cubit</b><br/>one state per screen"]
+    UC["<b>Use cases</b><br/>pure Dart, no Flutter"]
+    REPO["<b>Repository</b><br/>an interface per feature"]
+    API["<b>REST · Sockets</b><br/>Dio · Socket.IO · Pusher"]
+    DB["<b>SQLite</b><br/>offline-first cache"]
+    FCM["<b>Firebase</b><br/>FCM · analytics"]
+
+    UI <--> BLOC
+    BLOC --> UC
+    UC --> REPO
+    REPO --> API
+    REPO --> DB
+    REPO --> FCM
+
+    classDef presentation fill:#0969DA22,stroke:#0969DA,stroke-width:2px
+    classDef domain fill:#8250DF22,stroke:#8250DF,stroke-width:2px
+    classDef data fill:#1A7F3722,stroke:#1A7F37,stroke-width:2px
+    class UI,BLOC presentation
+    class UC,REPO domain
+    class API,DB,FCM data
+```
+
+<br>
+
 ## Shipped
 
 | App | What it is | Get it |
