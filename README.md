@@ -55,6 +55,7 @@ flowchart LR
 | App | What it is | Get it |
 | :-- | :-- | :-- |
 | **Ajirly** | Property rental and reservations — separate apps for owners and renters, with listings, availability calendars, bookings and in-app messaging. | [iOS](https://apps.apple.com/us/app/id6499079101) · [Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.user.iq) <br> [Provider iOS](https://apps.apple.com/us/app/id6499032520) · [Provider Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.provider) |
+| **Ahjizly** | Travel booking marketplace across Iraq — one Flutter codebase serving three roles: travellers book seats and redeem coupons, agencies publish trips and read finance dashboards, supervisors work inside the same app. | [iOS](https://apps.apple.com/us/app/id6824547698) · [Android](https://play.google.com/store/apps/details?id=com.companyah.ahjizly) |
 | **Jayek** | On-demand barber platform — real-time booking and chat over WebSockets, live tracking on Maps, secure in-app payments. | [iOS](https://apps.apple.com/us/app/id6751446398) · [Android](https://play.google.com/store/apps/details?id=com.client.jayek) <br> [Barber iOS](https://apps.apple.com/us/app/id6751446201) · [Barber Android](https://play.google.com/store/apps/details?id=com.ao307.provider.jayek) |
 | **Driving Education** | Driving school for women — lesson booking with certified instructors, interactive theory tests, progress tracking. | [iOS](https://apps.apple.com/us/app/id6744862262) · [Android](https://play.google.com/store/apps/details?id=com.ao307.drivingeducation) |
 | **Tamen Qalbak** | Islamic lifestyle app — prayer times, audio Quran, Azkar, Qibla compass. Offline-first on SQLite, native Kotlin modules, in-app subscriptions. | [Android](https://play.google.com/store/apps/details?id=com.ao307.qalbk.tamn) |
@@ -65,6 +66,8 @@ flowchart LR
 <br>
 
 **Ajirly** — Built and maintained the Flutter apps for both the owner and the renter side over a shared core. Reservation flows, property management, ratings, media handling and API integration. Supported production releases on both stores for a multi-app marketplace.
+
+**Ahjizly** — Built the marketplace and the provider back office into a single Flutter codebase with role-based access, rather than shipping a second app. Trip publishing, seat booking, coupons, multi-currency pricing, delegation to supervisors and partners, revenue dashboards and deep linking.
 
 **Jayek** — Built the customer and barber apps. Integrated real-time chat, live maps with background location, Firebase notifications and secure local storage. Implemented booking, service management, navigation and the provider's earnings workflow.
 
