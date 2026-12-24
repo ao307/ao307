@@ -89,23 +89,7 @@ I work with AI models as part of the delivery cycle: spec-driven development, ag
 
 <br>
 
-## Contributions
-
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg" />
-  <img src="./profile-3d-contrib/profile-season-animate.svg" width="100%" alt="A year of contributions, drawn as an isometric city" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ao307/ao307/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ao307/ao307/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/ao307/ao307/output/github-snake.svg" width="100%" alt="A snake eating this year of contributions" />
-</picture>
-
-<br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ao307&hide_border=true&background=00000000&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681" />
