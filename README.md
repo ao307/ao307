@@ -110,7 +110,7 @@ flowchart LR
 
 | Company | Role | When |
 | :-- | :-- | :-- |
-| **Const-Tech** | Software Engineer · Mobile | Nov 2022 — present |
+| **Const-Tech** | Software Engineer · Mobile | Nov 2024 — present |
 | **Mostaql** | Senior Software Engineer · Mobile — 50+ freelance projects | Nov 2023 — present |
 | **Webtek Digital** | Software Engineer · Mobile | Sep 2022 — Nov 2024 |
 | **Orange Digital Center** | Flutter Developer, trainee — hackathon 1st place | Jun 2022 — Sep 2022 |
