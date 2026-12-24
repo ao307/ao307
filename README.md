@@ -30,10 +30,10 @@ I work with AI models as part of the delivery cycle: spec-driven development, ag
 
 | App | What it is | Get it |
 | :-- | :-- | :-- |
-| <img src="https://play-lh.googleusercontent.com/xxHODDZEN1qLqywA4XXjnbKpzaoLKT7WEVpSEEqzwXH-SZeiSy4_f5sLjATCFhRGJjdOGhfQhx1id9xeHE1HoY8=w240-h480" width="46" alt="" /> &nbsp; **Ajirly** | Property rental and reservations — separate apps for owners and renters, with listings, availability calendars, bookings and in-app messaging. | [iOS](https://apps.apple.com/us/app/id6499079101) · [Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.user.iq) <br> [Provider iOS](https://apps.apple.com/us/app/id6499032520) · [Provider Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.provider) |
-| <img src="https://play-lh.googleusercontent.com/F0LAGZkEUPNo7zUCZntUs1nfmVnjgUAbPrStXbUjarl2py66PgaWXGRVbup8Ei1h75iomqofwq4E255YDolr=w240-h480" width="46" alt="" /> &nbsp; **Jayek** | On-demand barber platform — real-time booking and chat over WebSockets, live tracking on Maps, secure in-app payments. | [iOS](https://apps.apple.com/us/app/id6751446398) · [Android](https://play.google.com/store/apps/details?id=com.client.jayek) <br> [Barber iOS](https://apps.apple.com/us/app/id6751446201) · [Barber Android](https://play.google.com/store/apps/details?id=com.ao307.provider.jayek) |
-| <img src="https://play-lh.googleusercontent.com/DcAjVug0n9PhquAc391YSYujwAk1dga4MCmrkXMbGMoy86ZliSvR0qe5pU8Cnrc212Oax9PklWan9B3aQNfT=w240-h480" width="46" alt="" /> &nbsp; **Driving Education** | Driving school for women — lesson booking with certified instructors, interactive theory tests, progress tracking. | [iOS](https://apps.apple.com/us/app/id6744862262) · [Android](https://play.google.com/store/apps/details?id=com.ao307.drivingeducation) |
-| <img src="https://play-lh.googleusercontent.com/sRc3iPuMCzAZnv2pZ_Ylj4h7VmD3lM4zx1JstFD5lX8PtWXj0JriGEFuK_dsoutlfqHQp2hEXmr0_Fuu-G2xl9w=w240-h480" width="46" alt="" /> &nbsp; **Tamen Qalbak** | Islamic lifestyle app — prayer times, audio Quran, Azkar, Qibla compass. Offline-first on SQLite, native Kotlin modules, in-app subscriptions. | [Android](https://play.google.com/store/apps/details?id=com.ao307.qalbk.tamn) |
+| **Ajirly** | Property rental and reservations — separate apps for owners and renters, with listings, availability calendars, bookings and in-app messaging. | [iOS](https://apps.apple.com/us/app/id6499079101) · [Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.user.iq) <br> [Provider iOS](https://apps.apple.com/us/app/id6499032520) · [Provider Android](https://play.google.com/store/apps/details?id=com.ao307.ajirly.provider) |
+| **Jayek** | On-demand barber platform — real-time booking and chat over WebSockets, live tracking on Maps, secure in-app payments. | [iOS](https://apps.apple.com/us/app/id6751446398) · [Android](https://play.google.com/store/apps/details?id=com.client.jayek) <br> [Barber iOS](https://apps.apple.com/us/app/id6751446201) · [Barber Android](https://play.google.com/store/apps/details?id=com.ao307.provider.jayek) |
+| **Driving Education** | Driving school for women — lesson booking with certified instructors, interactive theory tests, progress tracking. | [iOS](https://apps.apple.com/us/app/id6744862262) · [Android](https://play.google.com/store/apps/details?id=com.ao307.drivingeducation) |
+| **Tamen Qalbak** | Islamic lifestyle app — prayer times, audio Quran, Azkar, Qibla compass. Offline-first on SQLite, native Kotlin modules, in-app subscriptions. | [Android](https://play.google.com/store/apps/details?id=com.ao307.qalbk.tamn) |
 
 <details>
 <summary><b>What I built in each</b></summary>
@@ -89,7 +89,23 @@ I work with AI models as part of the delivery cycle: spec-driven development, ag
 
 <br>
 
+## Contributions
+
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg" />
+  <img src="./profile-3d-contrib/profile-season-animate.svg" width="100%" alt="A year of contributions, drawn as an isometric city" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ao307/ao307/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ao307/ao307/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/ao307/ao307/output/github-snake.svg" width="100%" alt="A snake eating this year of contributions" />
+</picture>
+
+<br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ao307&hide_border=true&background=00000000&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681" />
